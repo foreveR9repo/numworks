@@ -1,0 +1,80 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#dcdcdc;color:#222;font:13px/1.4 "Segoe UI","Open Sans",Arial,sans-serif}
+a{color:#f24b7e;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+#topbar{display:flex;gap:14px;height:22px;padding:0 6px;align-items:center;background:#111;color:#ddd;font-size:10.5px;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+#topbar a{color:#ddd}
+header{display:flex;justify-content:space-between;align-items:flex-start;min-height:101px;background:#191919;padding:12px 18px 0 21px}
+#logo{display:block;width:411px;max-width:100%;height:auto}
+#account{position:relative;color:#888;font-size:12px;text-align:right}
+#account a,#bell{color:#fff}
+#badge{background:#ff7b1c;color:#fff;font-style:normal;font-weight:700;padding:0 4px;border-radius:2px}
+#notifs{position:absolute;right:0;top:24px;z-index:5;width:300px;max-height:320px;overflow:auto;background:#fff;color:#555;border:1px solid #bbb;text-align:left;box-shadow:0 3px 10px #0004}
+#account #notifs a{display:block;color:#333;padding:7px 10px;border-bottom:1px solid #eee}
+#account #notifs a.unread{border-left:3px solid #f24b7e;font-weight:600}
+#tabs{display:flex;flex-wrap:wrap;background:#101010;padding:0 15px}
+#tabs a{color:#fff;font-weight:700;padding:7px 16px}
+#tabs a.on{background:#f24b7e}
+#wrap{display:flex;gap:20px;align-items:flex-start;padding:15px}
+main{flex:1;min-width:0}
+aside{width:300px;flex:none;margin-top:7px}
+.bar{background:#555;color:#fff;font-weight:700;padding:7px 15px;min-height:33px}
+.box{background:#fff;border:1px solid #c8c8c8;margin:0 0 12px;padding:15px}
+main .box{margin-top:12px}
+.post{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid #eee}
+.post p{margin:0}
+.rank{width:20px;text-align:right;color:#bbb;font-size:16px}
+.score{width:34px;text-align:center;color:#ff8b60;font-size:17px;line-height:1.1}
+.score b{display:block;font-size:13px}
+.icon{width:50px;height:50px;flex:none;border-radius:50%;background:#ccc;color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;overflow:hidden}
+.icon img{width:100%;height:100%;object-fit:cover}
+.title{font-size:16px}
+.title a{color:#222}
+small,.meta,.small{color:#888;font-size:11px}
+.actions{display:flex;gap:10px;font-size:11px;font-weight:700}
+.actions a,.actions button{color:#888;font-weight:700}
+.actions .install{color:#f24b7e}
+.banner{display:block;width:100%;max-height:320px;object-fit:cover}
+.desc{padding:12px 4px;font-size:14px;overflow-wrap:anywhere}
+.desc img{max-width:100%}
+.cat{color:#888;border-top:1px solid #eee;padding-top:8px;margin-bottom:0}
+#search{width:100%;height:34px;border:1px solid #bbb;padding:0 10px;font:inherit;margin-bottom:12px}
+.big{display:block;width:100%;text-align:left;background:#f24b7e;color:#fff;font-weight:600;font-size:14px;padding:18px 15px;margin-bottom:12px}
+button.big{background:#f24b7e;color:#fff;padding:18px 15px}
+aside h2{margin:0;font-size:19px}
+aside h3{font-size:17px;line-height:1.3}
+aside ol{padding-left:20px}
+progress{width:100%;accent-color:#f24b7e}
+@media (max-width:760px){
+  header{flex-direction:column;gap:8px;padding:12px 16px}
+  #account{align-self:flex-end}
+  #wrap{flex-direction:column;padding:12px 16px}
+  main,aside{width:100%}
+  .rank{display:none}
+}
+
+/* ---- easier install */
+#lang{color:#fff;font-weight:700}
+#status{margin:8px 0;padding-left:22px;position:relative;overflow-wrap:anywhere}
+#status::before{content:"";position:absolute;left:2px;top:.45em;width:11px;height:11px;border-radius:50%;background:#aaa}
+#status[data-kind=ok]::before{background:#2fa84f}
+#status[data-kind=busy]::before{background:#ff9d1c;animation:pulse 1s infinite}
+#status[data-kind=err]::before{background:#d93434}
+#status[data-kind=err]{color:#a31d1d}
+@keyframes pulse{50%{opacity:.3}}
+#installed{margin:6px 0;padding-left:18px}
+#installed small{color:#999}
+button.link{color:#f24b7e;font-weight:700;margin-top:6px;text-align:left}
+.pickbox{width:18px;flex:none;display:flex;align-items:center}
+.pick{width:16px;height:16px;accent-color:#f24b7e;cursor:pointer}
+.tag{display:none;font-style:normal;font-size:11px;font-weight:700;color:#2fa84f}
+.post.has .tag{display:inline}
+.busy .install,.busy #cart button,.busy #connect{opacity:.5;pointer-events:none}
+.actions .install{background:#f24b7e;color:#fff;padding:3px 12px;border-radius:3px}
+body.cart{padding-bottom:70px}
+#cart{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;background:#111;color:#fff;padding:12px 16px;box-shadow:0 -3px 12px #0006}
+#cart button{background:#f24b7e;color:#fff;font-weight:700;padding:8px 18px;border-radius:3px}
+#cart button.ghost{background:none;color:#ccc;text-decoration:underline;padding:8px}
+#drop{position:fixed;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;background:#f24b7ee6;color:#fff;font-size:26px;font-weight:700;text-align:center;padding:20px;pointer-events:none}
+@media (max-width:760px){.pickbox{display:none}}
