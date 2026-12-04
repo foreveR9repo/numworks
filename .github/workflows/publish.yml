@@ -1,0 +1,57 @@
+name: Publish shop
+
+# Add an app: put apps/<name>.nwa (+ optional icon / banner / info) in the repo and push. That's all.
+on:
+  push:
+    branches: [main]
+    paths: ['apps/**', 'assets/**', 'build.py', 'data/**', 'pages/**', '.github/workflows/publish.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write   # to commit the generated pages
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Generate pages
+        run: python build.py
+
+      - name: Save generated pages (release dates, pages) in the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A index.html pages data
+          if ! git diff --cached --quiet; then
+            git commit -m "Update shop pages [skip ci]"
+            git push
+          fi
+
+      - name: Prepare site
+        run: |
+          mkdir _site
+          cp -r index.html pages apps assets LICENSE _site/
+          rm -f _site/assets/vendor/eadk.o   # NumWorks' file: never published
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
