@@ -1,1 +1,122 @@
-{}
+{
+  "amongusv2": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "a328da2e959d687d174f7c4675cc6e7e46816aa492a79c233acbd22a3bae8d0d",
+    "date": 1796429167
+  },
+  "bindingofisaac": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "813e4a9d06215079f50339bdafcbd8da510d18432eea866fadb517179d013a15",
+    "date": 1796429167
+  },
+  "celeste": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "253032b9be8910612e1502d48dcc081091849623023e05e435d8ebf390eeebf2",
+    "date": 1796429167
+  },
+  "championisland": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "bd038316c6817c8d246bb85b326d4bba3cd071f1c1d3a47dc8cac4b0f59a0ccd",
+    "date": 1796429167
+  },
+  "cookieclicker": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "f709fbec836a9002721ce4bc7191530ceb2a2eefc73ba97f04c200aed4c0e8b8",
+    "date": 1796429167
+  },
+  "donkeykong": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "5589cd0b4c2ee228f6cb90b1481a79ae84775270d42db39f6ac3bd2351009e1b",
+    "date": 1796429167
+  },
+  "dune": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "5b616fb78b0e52079d0e6575cd5bd0a62e57b228e2ee79474a73249549eb42bb",
+    "date": 1796429167
+  },
+  "finalearth2": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "e9f686d2ebae77693d1215689b226a0771445bcd13cd0fe1933d963b3f1a73c5",
+    "date": 1796429167
+  },
+  "fivenightsatfreddys": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "aa7e9a5b802595673fa48a27beebb360bad46f0d4a504b30cfdfa6239f2de701",
+    "date": 1796429167
+  },
+  "fivenightsatfreddys2": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "5bd42fce99f9ddec2a01d2f5a4cc64e45d07a70c76ccc022175638ceab03ad40",
+    "date": 1796429167
+  },
+  "hillclimbracing": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "cc8edd7277bddb2b1509485db3882624232c74659927029c0dc5b4accd35ef31",
+    "date": 1796429167
+  },
+  "hollowknight": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "f25242413c9d4653c897c4a7cc5d05e8c9f0ca479b1c4fd16c3a14d9bed2fa62",
+    "date": 1796429167
+  },
+  "jetpackjoyride": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "4709218f0bc5208c79ce48b97fc001a106bf9ba041071e1f5d8b56fa06a1e199",
+    "date": 1796429167
+  },
+  "leveldevil": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "f925a858728032bfc402c53a9318add53b661506166d4115e6b0c0245b5bac5f",
+    "date": 1796429167
+  },
+  "monkeymart": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "6ccdf00b051a89625dca60bd02e6517995357214deb29e7271d8eade7a393ed3",
+    "date": 1796429167
+  },
+  "numvisuals": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "8346b521cc333d89c1ea6d6f1c719e26d1905cb2a8f67ff94c73a23af989e36f",
+    "date": 1796429167
+  },
+  "sonicthehedgehog": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "0abab98a817dcd61aaeab4e9f4cc048e9ccbdbc5711913b1a9e418a1b8a77675",
+    "date": 1796429167
+  },
+  "stickmanhook": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "0a3bf1dcb578757d4e7b104bc10c41ba9106b84accd852bf63e5801e3e304063",
+    "date": 1796429167
+  },
+  "tombofthemask": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "613bf48a12d8570a391a8534377982ae649aa02225d8b03d8c6dc0320bc9362d",
+    "date": 1796429167
+  },
+  "undertale": {
+    "downloads": 0,
+    "event": "new",
+    "hash": "da676882d77d080359d02776161564193bbe618d11a5596f14ab4b89ff084878",
+    "date": 1796429167
+  }
+}
